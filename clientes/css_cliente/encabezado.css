@@ -1,0 +1,1042 @@
+/*=====================================
+        FERROMINER'S
+        ENCABEZADO CLIENTE
+======================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+:root{
+
+    --negro:#111111;
+    --amarillo:#FFC107;
+    --amarillo-hover:#ffca2c;
+    --blanco:#FFFFFF;
+    --gris:#f5f5f5;
+    --gris-texto:#666666;
+    --sombra:0 8px 25px rgba(0,0,0,.10);
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--gris);
+
+}
+
+/*=====================================
+        HEADER
+======================================*/
+
+.encabezado{
+
+    width:100%;
+    position:sticky;
+    top:0;
+    left:0;
+    z-index:999;
+    background:#faf7f7;
+    box-shadow:var(--sombra);
+
+}
+
+/*=====================================
+        CONTENEDOR
+======================================*/
+
+.contenedor-header{
+
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+
+}
+
+/*=====================================
+        BARRA SUPERIOR
+======================================*/
+
+.barra-superior{
+
+    background:#fff;
+    border-bottom:1px solid #0f0d0d;
+
+}
+
+.barra-superior .contenedor-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+
+    padding:18px 0;
+
+}
+
+/*=====================================
+        LOGO
+======================================*/
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    text-decoration:none;
+
+    color:var(--negro);
+
+}
+
+.logo img{
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid var(--amarillo);
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+    font-weight:800;
+
+    color:var(--negro);
+
+}
+
+.logo span{
+
+    font-size:14px;
+
+    color:var(--gris-texto);
+
+}
+
+/*=====================================
+        BUSCADOR
+======================================*/
+
+.buscador{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:center;
+
+    max-width:650px;
+
+    margin:0 25px;
+
+}
+
+.buscador input{
+
+    width:100%;
+
+    height:52px;
+
+    border:2px solid #e8e8e8;
+
+    border-right:none;
+
+    outline:none;
+
+    padding:0 20px;
+
+    border-radius:12px 0 0 12px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.buscador input:focus{
+
+    border-color:var(--amarillo);
+
+}
+
+.buscador button{
+
+    width:60px;
+
+    height:52px;
+
+    border:none;
+
+    background:var(--amarillo);
+
+    color:var(--negro);
+
+    font-size:18px;
+
+    border-radius:0 12px 12px 0;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.buscador button:hover{
+
+    background:var(--amarillo-hover);
+
+}
+/*=====================================
+        FERROMINER'S
+        ENCABEZADO CLIENTE
+======================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+:root{
+
+    --negro:#111111;
+    --amarillo:#FFC107;
+    --amarillo-hover:#ffca2c;
+    --blanco:#FFFFFF;
+    --gris:#f5f5f5;
+    --gris-texto:#666666;
+    --sombra:0 8px 25px rgba(0,0,0,.10);
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--gris);
+
+}
+
+/*=====================================
+        HEADER
+======================================*/
+
+.encabezado{
+
+    width:100%;
+    position:sticky;
+    top:0;
+    left:0;
+    z-index:999;
+    background:#fff;
+    box-shadow:var(--sombra);
+
+}
+
+/*=====================================
+        CONTENEDOR
+======================================*/
+
+.contenedor-header{
+
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+
+}
+
+/*=====================================
+        BARRA SUPERIOR
+======================================*/
+
+.barra-superior{
+
+    background:#fff;
+    border-bottom:1px solid #ececec;
+
+}
+
+.barra-superior .contenedor-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+
+    padding:18px 0;
+
+}
+
+/*=====================================
+        LOGO
+======================================*/
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    text-decoration:none;
+
+    color:var(--negro);
+
+}
+
+.logo img{
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid var(--amarillo);
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+    font-weight:800;
+
+    color:var(--negro);
+
+}
+
+.logo span{
+
+    font-size:14px;
+
+    color:var(--gris-texto);
+
+}
+
+/*=====================================
+        BUSCADOR
+======================================*/
+
+.buscador{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:center;
+
+    max-width:650px;
+
+    margin:0 25px;
+
+}
+
+.buscador input{
+
+    width:100%;
+
+    height:52px;
+
+    border:2px solid #e8e8e8;
+
+    border-right:none;
+
+    outline:none;
+
+    padding:0 20px;
+
+    border-radius:12px 0 0 12px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.buscador input:focus{
+
+    border-color:var(--amarillo);
+
+}
+
+.buscador button{
+
+    width:60px;
+
+    height:52px;
+
+    border:none;
+
+    background:var(--amarillo);
+
+    color:var(--negro);
+
+    font-size:18px;
+
+    border-radius:0 12px 12px 0;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.buscador button:hover{
+
+    background:var(--amarillo-hover);
+
+}
+/*=====================================
+        ACCIONES HEADER
+======================================*/
+
+.acciones-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+/*=====================================
+        ICONOS
+======================================*/
+
+.acciones-header>a{
+
+    width:48px;
+
+    height:48px;
+
+    background:#fff;
+
+    border:2px solid #ececec;
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:var(--negro);
+
+    font-size:19px;
+
+    position:relative;
+
+    transition:.35s;
+
+}
+
+.acciones-header>a:hover{
+
+    background:var(--amarillo);
+
+    border-color:var(--amarillo);
+
+    color:#111;
+
+    transform:translateY(-3px);
+
+}
+
+/*=====================================
+        CONTADOR CARRITO
+======================================*/
+
+.contador{
+
+    position:absolute;
+
+    top:-8px;
+
+    right:-8px;
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    background:#e53935;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:11px;
+
+    font-weight:700;
+
+}
+
+/*=====================================
+        PERFIL
+======================================*/
+
+.perfil-cliente{
+
+    position:relative;
+
+}
+
+.btn-perfil{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:#fff;
+
+    border:2px solid #ececec;
+
+    border-radius:15px;
+
+    padding:8px 15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-perfil:hover{
+
+    border-color:var(--amarillo);
+
+}
+
+.avatar{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background:var(--amarillo);
+
+    color:#111;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:20px;
+
+}
+
+.datos-usuario{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.datos-usuario small{
+
+    color:#777;
+
+    font-size:12px;
+
+}
+
+.datos-usuario strong{
+
+    font-size:15px;
+
+    color:#111;
+
+}
+
+.flecha{
+
+    color:#777;
+
+    transition:.3s;
+
+}
+
+.btn-perfil:hover .flecha{
+
+    transform:rotate(180deg);
+
+}
+
+/*=====================================
+        MENÚ PERFIL
+======================================*/
+
+.menu-perfil{
+
+    position:absolute;
+
+    top:75px;
+
+    right:0;
+
+    width:290px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:.35s;
+
+    z-index:999;
+
+}
+
+.perfil-cliente:hover .menu-perfil{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+.cabecera-perfil{
+
+    background:#111;
+
+    color:#fff;
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+.avatar-grande{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    background:var(--amarillo);
+
+    color:#111;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    margin:auto;
+
+    margin-bottom:15px;
+
+}
+
+.cabecera-perfil h3{
+
+    font-size:20px;
+
+    margin-bottom:8px;
+
+}
+
+.cabecera-perfil p{
+
+    color:#ddd;
+
+    font-size:14px;
+
+}
+
+.menu-perfil a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px 25px;
+
+    color:#333;
+
+    transition:.3s;
+
+}
+
+.menu-perfil a:hover{
+
+    background:#FFC107;
+
+    color:#111;
+
+}
+
+.menu-perfil hr{
+
+    border:none;
+
+    border-top:1px solid #eee;
+
+}
+
+.cerrar-sesion{
+
+    color:#d32f2f !important;
+
+    font-weight:600;
+
+}
+/*=====================================
+        MENÚ PRINCIPAL
+======================================*/
+
+.menu-principal{
+
+    background:#111;
+
+}
+
+.menu-principal .contenedor-header{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:35px;
+
+    height:60px;
+
+    position:relative;
+
+}
+
+.menu-principal a{
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+}
+
+.menu-principal a i{
+
+    color:#FFC107;
+
+    font-size:16px;
+
+}
+
+.menu-principal a:hover{
+
+    background:#FFC107;
+
+    color:#111;
+
+}
+
+.menu-principal a:hover i{
+
+    color:#111;
+
+}
+
+/*=====================================
+        BOTÓN MENÚ MÓVIL
+======================================*/
+
+.btn-menu-movil{
+
+    display:none;
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#FFC107;
+
+    color:#111;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+/*=====================================
+        MENÚ RESPONSIVE
+======================================*/
+
+.menu-responsive{
+
+    display:none;
+
+    background:#111;
+
+    padding:15px 0;
+
+}
+
+.menu-responsive a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:#fff;
+
+    padding:15px 25px;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.menu-responsive a:hover{
+
+    background:#FFC107;
+
+    color:#111;
+
+}
+
+.menu-responsive a i{
+
+    width:25px;
+
+    color:#FFC107;
+
+}
+
+.menu-responsive a:hover i{
+
+    color:#111;
+
+}
+
+.cerrar-responsive{
+
+    color:#ff5252 !important;
+
+}
+
+/*=====================================
+        RESPONSIVE
+======================================*/
+
+@media(max-width:1200px){
+
+    .buscador{
+
+        max-width:450px;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .barra-superior .contenedor-header{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .logo{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .buscador{
+
+        order:3;
+
+        width:100%;
+
+        max-width:100%;
+
+        margin-top:15px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .menu-principal .contenedor-header{
+
+        justify-content:flex-end;
+
+        height:65px;
+
+    }
+
+    .menu-principal a{
+
+        display:none;
+
+    }
+
+    .btn-menu-movil{
+
+        display:flex;
+
+        justify-content:center;
+
+        align-items:center;
+
+    }
+
+    .menu-responsive.activo{
+
+        display:block;
+
+    }
+
+    .acciones-header{
+
+        gap:10px;
+
+    }
+
+    .datos-usuario{
+
+        display:none;
+
+    }
+
+    .btn-perfil{
+
+        padding:6px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .logo h2{
+
+        font-size:22px;
+
+    }
+
+    .logo span{
+
+        display:none;
+
+    }
+
+    .logo img{
+
+        width:55px;
+
+        height:55px;
+
+    }
+
+    .acciones-header>a{
+
+        width:42px;
+
+        height:42px;
+
+        font-size:17px;
+
+    }
+
+    .avatar{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+    .menu-perfil{
+
+        width:260px;
+
+        right:-10px;
+
+    }
+
+    .buscador input{
+
+        font-size:14px;
+
+    }
+
+}

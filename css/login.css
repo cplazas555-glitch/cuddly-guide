@@ -1,0 +1,654 @@
+/*====================================
+        FUENTE Y RESETEO
+====================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:#111;
+    overflow:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+/*====================================
+        CONTENEDOR PRINCIPAL
+====================================*/
+
+.contenedor-login{
+
+    width:100%;
+    height:100vh;
+
+    display:grid;
+
+    grid-template-columns:55% 45%;
+
+}
+
+/*====================================
+        LADO IZQUIERDO
+====================================*/
+
+.lado-imagen{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.slider-login{
+
+    width:100%;
+    height:100%;
+
+    position:relative;
+
+}
+
+.slide-login{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    opacity:0;
+
+    transition:1s;
+
+}
+
+.slide-login.activo{
+
+    opacity:1;
+
+    z-index:2;
+
+}
+
+.slide-login img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+}
+/*====================================
+        CONTENIDO DEL SLIDER
+====================================*/
+
+.contenido-slide{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.60);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:60px;
+
+}
+
+.logo-login{
+
+    width:180px !important;
+
+    height:auto !important;
+
+    object-fit:contain !important;
+
+    margin-bottom:30px;
+
+}
+
+.contenido-slide h1{
+
+    font-size:48px;
+
+    color:#FFD000;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.contenido-slide h2{
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+
+}
+
+.contenido-slide p{
+
+    max-width:500px;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+    color:#f5f5f5;
+
+}
+
+/*====================================
+        LADO DERECHO
+====================================*/
+
+.lado-formulario{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#111,#1d1d1d);
+
+    padding:40px;
+
+}
+
+/*====================================
+            FORMULARIO
+====================================*/
+
+form{
+
+    width:100%;
+
+    max-width:450px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    border-radius:20px;
+
+    padding:45px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+}
+
+form h2{
+
+    font-size:36px;
+
+    color:#FFD000;
+
+    margin-bottom:10px;
+
+}
+
+form p{
+
+    color:#ddd;
+
+    margin-bottom:35px;
+
+    line-height:1.6;
+
+}
+/*====================================
+        INPUTS DEL FORMULARIO
+====================================*/
+
+.input-box{
+
+    position:relative;
+
+    margin-bottom:25px;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    height:55px;
+
+    background:#fff;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:10px;
+
+    padding-left:50px;
+
+    padding-right:50px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.input-box input:focus{
+
+    border:2px solid #FFD000;
+
+    box-shadow:0 0 12px rgba(255,208,0,.4);
+
+}
+
+.input-box i:first-child{
+
+    position:absolute;
+
+    left:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+.ver-password{
+
+    position:absolute;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#777;
+
+    transition:.3s;
+
+}
+
+.ver-password:hover{
+
+    color:#FFD000;
+
+}
+
+/*====================================
+        RECORDAR Y OLVIDÉ
+====================================*/
+
+.opciones{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    font-size:14px;
+
+}
+
+.opciones label{
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.opciones input{
+
+    accent-color:#FFD000;
+
+}
+
+.opciones a{
+
+    color:#FFD000;
+
+    transition:.3s;
+
+}
+
+.opciones a:hover{
+
+    color:white;
+
+}
+
+/*====================================
+        BOTÓN INGRESAR
+====================================*/
+
+form button{
+
+    width:100%;
+
+    height:55px;
+
+    background:#FFD000;
+
+    color:#111;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-bottom:25px;
+
+}
+
+form button:hover{
+
+    background:white;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+/*====================================
+        REGISTRO
+====================================*/
+
+.registro{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.registro a{
+
+    color:#FFD000;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.registro a:hover{
+
+    color:white;
+
+}
+/*====================================
+        ANIMACIONES
+====================================*/
+
+.lado-imagen{
+
+    animation:deslizarIzquierda 1s ease;
+
+}
+
+.lado-formulario{
+
+    animation:deslizarDerecha 1s ease;
+
+}
+
+@keyframes deslizarIzquierda{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes deslizarDerecha{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*====================================
+        EFECTOS
+====================================*/
+
+.slide-login img{
+
+    transition:transform 6s linear;
+
+}
+
+.slide-login.activo img{
+
+    transform:scale(1.08);
+
+}
+
+form{
+
+    transition:.4s;
+
+}
+
+form:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 30px 60px rgba(0,0,0,.40);
+
+}
+
+/*====================================
+        RESPONSIVE TABLET
+====================================*/
+
+@media(max-width:992px){
+
+    .contenedor-login{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .lado-imagen{
+
+        display:none;
+
+    }
+
+    .lado-formulario{
+
+        width:100%;
+
+        height:100vh;
+
+        padding:30px;
+
+    }
+
+    form{
+
+        max-width:500px;
+
+    }
+
+}
+
+/*====================================
+        RESPONSIVE CELULAR
+====================================*/
+
+@media(max-width:576px){
+
+    body{
+
+        overflow:auto;
+
+    }
+
+    .lado-formulario{
+
+        padding:20px;
+
+    }
+
+    form{
+
+        padding:30px;
+
+        border-radius:15px;
+
+    }
+
+    form h2{
+
+        font-size:30px;
+
+    }
+
+    form p{
+
+        font-size:15px;
+
+    }
+
+    .input-box input{
+
+        height:50px;
+
+        font-size:15px;
+
+    }
+
+    form button{
+
+        height:50px;
+
+        font-size:16px;
+
+    }
+
+    .opciones{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+    .registro{
+
+        font-size:14px;
+
+    }
+
+}
+
+/*====================================
+        SCROLL PERSONALIZADO
+====================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#FFD000;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}

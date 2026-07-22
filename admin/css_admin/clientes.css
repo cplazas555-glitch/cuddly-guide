@@ -1,0 +1,789 @@
+/*=====================================
+        GESTIÓN CLIENTES
+======================================*/
+
+.barra-clientes{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.acciones{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.btn-nuevo{
+
+    background:#FFD000;
+
+    color:#111;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    font-size:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.3s;
+
+}
+
+.btn-nuevo:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.filtros{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+}
+
+.buscar{
+
+    position:relative;
+
+}
+
+.buscar i{
+
+    position:absolute;
+
+    top:50%;
+
+    left:15px;
+
+    transform:translateY(-50%);
+
+    color:#888;
+
+}
+
+.buscar input{
+
+    width:280px;
+
+    height:45px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    padding-left:45px;
+
+    padding-right:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.buscar input:focus{
+
+    border-color:#FFD000;
+
+}
+
+.filtros select{
+
+    height:45px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    padding:0 15px;
+
+    cursor:pointer;
+
+    background:#fff;
+
+}
+/*=====================================
+        TABLA CLIENTES
+======================================*/
+
+.tabla-contenedor{
+
+    background:#fff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    margin-bottom:30px;
+
+    overflow-x:auto;
+
+}
+
+.tabla-clientes{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    min-width:1100px;
+
+}
+
+.tabla-clientes thead{
+
+    background:#111;
+
+    color:#FFD000;
+
+}
+
+.tabla-clientes th{
+
+    padding:18px 15px;
+
+    text-align:left;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.tabla-clientes td{
+
+    padding:15px;
+
+    border-bottom:1px solid #eee;
+
+    color:#555;
+
+    vertical-align:middle;
+
+}
+
+.tabla-clientes tbody tr{
+
+    transition:.3s;
+
+}
+
+.tabla-clientes tbody tr:hover{
+
+    background:#fafafa;
+
+}
+
+/*=====================================
+        ESTADOS
+======================================*/
+
+.estado{
+
+    display:inline-block;
+
+    padding:7px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.estado.activo{
+
+    background:#D4EDDA;
+
+    color:#1B5E20;
+
+}
+
+.estado.inactivo{
+
+    background:#F8D7DA;
+
+    color:#B71C1C;
+
+}
+
+/*=====================================
+        BOTONES ACCIONES
+======================================*/
+
+.btn-ver,
+.btn-editar,
+.btn-eliminar{
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    margin-right:6px;
+
+    transition:.3s;
+
+    color:#fff;
+
+}
+
+.btn-ver{
+
+    background:#2196F3;
+
+}
+
+.btn-editar{
+
+    background:#FFC107;
+
+    color:#111;
+
+}
+
+.btn-eliminar{
+
+    background:#F44336;
+
+}
+
+.btn-ver:hover,
+.btn-editar:hover,
+.btn-eliminar:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 6px 15px rgba(0,0,0,.20);
+
+}
+/*=====================================
+        PAGINACIÓN
+======================================*/
+
+.paginacion{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:25px;
+
+}
+
+.paginacion button{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#fff;
+
+    color:#555;
+
+    cursor:pointer;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.paginacion button:hover{
+
+    background:#FFD000;
+
+    color:#111;
+
+}
+
+.paginacion .activo{
+
+    background:#FFD000;
+
+    color:#111;
+
+}
+
+/*=====================================
+        MODAL
+======================================*/
+
+.modal{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.60);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    z-index:9999;
+
+}
+
+.modal-contenido{
+
+    width:100%;
+
+    max-width:900px;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    animation:zoom .3s ease;
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.90);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*=====================================
+        CABECERA MODAL
+======================================*/
+
+.modal-header{
+
+    background:#111;
+
+    color:#FFD000;
+
+    padding:20px 30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.modal-header h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:22px;
+
+}
+
+.cerrar-modal{
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cerrar-modal:hover{
+
+    transform:rotate(90deg);
+
+}
+/*=====================================
+        FORMULARIO
+======================================*/
+
+.modal form{
+
+    padding:30px;
+
+}
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.campo{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.campo label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.campo input,
+
+.campo select,
+
+.campo textarea{
+
+    width:100%;
+
+    padding:12px 15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.campo input:focus,
+
+.campo select:focus,
+
+.campo textarea:focus{
+
+    border-color:#FFD000;
+
+    box-shadow:0 0 8px rgba(255,208,0,.35);
+
+}
+
+textarea{
+
+    resize:vertical;
+
+    min-height:110px;
+
+}
+
+.campo-completo{
+
+    grid-column:1 / -1;
+
+}
+
+/*=====================================
+        BOTONES FORMULARIO
+======================================*/
+
+.botones-form{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+.btn-guardar,
+
+.btn-cancelar{
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-guardar{
+
+    background:#FFD000;
+
+    color:#111;
+
+}
+
+.btn-guardar:hover{
+
+    background:#e6bc00;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.btn-cancelar{
+
+    background:#f1f1f1;
+
+    color:#444;
+
+}
+
+.btn-cancelar:hover{
+
+    background:#dcdcdc;
+
+}
+
+/*=====================================
+        INPUT FILE
+======================================*/
+
+input[type="file"]{
+
+    padding:10px;
+
+    background:#fafafa;
+
+    cursor:pointer;
+
+}
+
+input[type="file"]::-webkit-file-upload-button{
+
+    background:#FFD000;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:#111;
+
+    font-weight:600;
+
+    margin-right:15px;
+
+}
+/*=====================================
+        RESPONSIVE
+======================================*/
+
+@media(max-width:992px){
+
+    .barra-clientes{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .filtros{
+
+        width:100%;
+
+        flex-direction:column;
+
+    }
+
+    .buscar{
+
+        width:100%;
+
+    }
+
+    .buscar input{
+
+        width:100%;
+
+    }
+
+    .filtros select{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .campo-completo{
+
+        grid-column:auto;
+
+    }
+
+    .botones-form{
+
+        flex-direction:column;
+
+    }
+
+    .btn-guardar,
+
+    .btn-cancelar{
+
+        width:100%;
+
+    }
+
+    .tabla-clientes{
+
+        min-width:900px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .btn-nuevo{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .paginacion{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+}
+
+/*=====================================
+        ANIMACIONES
+======================================*/
+
+.tabla-contenedor,
+
+.barra-clientes{
+
+    animation:fadeInUp .5s ease;
+
+}
+
+@keyframes fadeInUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

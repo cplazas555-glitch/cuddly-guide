@@ -1,0 +1,1180 @@
+/*=====================================
+        ESTILOS GENERALES
+======================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f8f8f8;
+
+    color:#222;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+section{
+
+    padding:90px 8%;
+
+}
+
+.titulo-seccion{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.titulo-seccion span{
+
+    color:#FFD000;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.titulo-seccion h2{
+
+    font-size:42px;
+
+    color:#111;
+
+    margin:18px 0;
+
+}
+
+.titulo-seccion p{
+
+    max-width:720px;
+
+    margin:auto;
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+
+/*=====================================
+            BANNER
+======================================*/
+
+.banner-servicios{
+
+    width:100%;
+
+    height:70vh;
+
+    background:url("../img/banner-servicios.jpg") center center/cover no-repeat;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.overlay-servicios{
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.65);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:20px;
+
+}
+
+.overlay-servicios span{
+
+    color:#FFD000;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    margin-bottom:15px;
+
+}
+
+.overlay-servicios h1{
+
+    font-size:60px;
+
+    max-width:900px;
+
+    margin-bottom:25px;
+
+}
+
+.overlay-servicios p{
+
+    max-width:760px;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+
+.btn-banner{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:#FFD000;
+
+    color:#111;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-banner:hover{
+
+    background:white;
+
+    transform:translateY(-5px);
+
+}
+
+
+/*=====================================
+        SERVICIOS
+======================================*/
+
+.servicios-principales{
+
+    background:#ffffff;
+
+}
+
+.contenedor-servicios{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+.card-servicio{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    border-top:5px solid #FFD000;
+
+}
+
+.card-servicio:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.card-servicio i{
+
+    width:90px;
+
+    height:90px;
+
+    background:#FFD000;
+
+    color:#111;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    font-size:38px;
+
+}
+
+.card-servicio h3{
+
+    font-size:26px;
+
+    margin-bottom:18px;
+
+    color:#111;
+
+}
+
+.card-servicio p{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:25px;
+
+}
+
+.card-servicio a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.card-servicio a:hover{
+
+    color:#FFD000;
+
+}
+/*=====================================
+        PROCESO DE ATENCIÓN
+======================================*/
+
+.proceso{
+
+    background:#f5f5f5;
+
+}
+
+.contenedor-proceso{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+.paso{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.paso:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.numero{
+
+    width:70px;
+
+    height:70px;
+
+    background:#FFD000;
+
+    color:#111;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.paso h3{
+
+    font-size:24px;
+
+    color:#111;
+
+    margin-bottom:15px;
+
+}
+
+.paso p{
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+
+/*=====================================
+        EFECTO HOVER
+======================================*/
+
+.card-servicio::before,
+.paso::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(255,208,0,.08);
+
+    transition:.5s;
+
+}
+
+.card-servicio:hover::before,
+.paso:hover::before{
+
+    left:100%;
+
+}
+
+
+/*=====================================
+        ANIMACIÓN
+======================================*/
+
+.card-servicio,
+.paso{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*=====================================
+        RESPONSIVE
+======================================*/
+
+@media(max-width:1100px){
+
+    .contenedor-servicios{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .contenedor-proceso{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .overlay-servicios h1{
+
+        font-size:42px;
+
+    }
+
+    .overlay-servicios p{
+
+        font-size:16px;
+
+    }
+
+    .contenedor-servicios{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contenedor-proceso{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .banner-servicios{
+
+        height:55vh;
+
+    }
+
+    .titulo-seccion h2{
+
+        font-size:34px;
+
+    }
+
+    .card-servicio{
+
+        padding:30px 25px;
+
+    }
+
+}
+/*=====================================
+        ¿POR QUÉ ELEGIRNOS?
+======================================*/
+
+.porque-servicios{
+
+    background:#ffffff;
+
+}
+
+.contenedor-beneficios{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+.beneficio{
+
+    background:#fff;
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    border-top:5px solid #FFD000;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.beneficio:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.icono-beneficio{
+
+    width:90px;
+
+    height:90px;
+
+    background:#FFD000;
+
+    color:#111;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 25px;
+
+}
+
+.icono-beneficio i{
+
+    font-size:38px;
+
+}
+
+.beneficio h3{
+
+    font-size:26px;
+
+    color:#111;
+
+    margin-bottom:18px;
+
+}
+
+.beneficio p{
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+.beneficio::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:5px;
+
+    left:0;
+
+    top:0;
+
+    background:#FFD000;
+
+}
+
+
+/*=====================================
+        PREGUNTAS FRECUENTES
+======================================*/
+
+.faq{
+
+    background:#f5f5f5;
+
+}
+
+.contenedor-faq{
+
+    max-width:900px;
+
+    margin:50px auto 0;
+
+}
+
+.contenedor-faq details{
+
+    background:#fff;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    overflow:hidden;
+
+    transition:.3s;
+
+}
+
+.contenedor-faq details:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.contenedor-faq summary{
+
+    padding:22px 25px;
+
+    cursor:pointer;
+
+    list-style:none;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    color:#111;
+
+    position:relative;
+
+}
+
+.contenedor-faq summary::-webkit-details-marker{
+
+    display:none;
+
+}
+
+.contenedor-faq summary::after{
+
+    content:"+";
+
+    position:absolute;
+
+    right:25px;
+
+    font-size:28px;
+
+    color:#FFD000;
+
+    transition:.3s;
+
+}
+
+.contenedor-faq details[open] summary::after{
+
+    content:"−";
+
+}
+
+.contenedor-faq details p{
+
+    padding:0 25px 25px;
+
+    color:#666;
+
+    line-height:1.9;
+
+}
+
+
+/*=====================================
+        RESPONSIVE
+======================================*/
+
+@media(max-width:992px){
+
+    .contenedor-beneficios{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .beneficio{
+
+        padding:35px 25px;
+
+    }
+
+    .icono-beneficio{
+
+        width:80px;
+
+        height:80px;
+
+    }
+
+    .icono-beneficio i{
+
+        font-size:32px;
+
+    }
+
+}
+/*=====================================
+        LLAMADO A LA ACCIÓN
+======================================*/
+
+.cta-servicios{
+
+    background:linear-gradient(135deg,#111,#222);
+
+    color:#fff;
+
+    text-align:center;
+
+}
+
+.cta-contenido{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.cta-contenido span{
+
+    color:#FFD000;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.cta-contenido h2{
+
+    font-size:46px;
+
+    margin:20px 0;
+
+    color:#FFD000;
+
+}
+
+.cta-contenido p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#ddd;
+
+    margin-bottom:40px;
+
+}
+
+.botones-cta{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn-principal,
+
+.btn-secundario{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-principal{
+
+    background:#FFD000;
+
+    color:#111;
+
+}
+
+.btn-principal:hover{
+
+    background:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+.btn-secundario{
+
+    border:2px solid #FFD000;
+
+    color:#FFD000;
+
+}
+
+.btn-secundario:hover{
+
+    background:#FFD000;
+
+    color:#111;
+
+}
+
+
+/*=====================================
+            FOOTER
+======================================*/
+
+footer{
+
+    background:#111;
+
+    color:#fff;
+
+    padding:70px 8% 25px;
+
+}
+
+.footer-contenedor{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:40px;
+
+}
+
+.footer-logo{
+
+    width:130px;
+
+    margin-bottom:20px;
+
+}
+
+.footer-col h3{
+
+    color:#FFD000;
+
+    margin-bottom:20px;
+
+}
+
+.footer-col p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+}
+
+.footer-col a{
+
+    display:block;
+
+    text-decoration:none;
+
+    color:#ddd;
+
+    margin-bottom:12px;
+
+    transition:.3s;
+
+}
+
+.footer-col a:hover{
+
+    color:#FFD000;
+
+    padding-left:8px;
+
+}
+
+.redes-sociales{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.redes-sociales a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#FFD000;
+
+    color:#111;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.redes-sociales a:hover{
+
+    background:#fff;
+
+    transform:translateY(-6px);
+
+}
+
+.copyright{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    color:#aaa;
+
+}
+
+
+/*=====================================
+        BOTÓN WHATSAPP
+======================================*/
+
+.whatsapp{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    background:#25D366;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:34px;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.12);
+
+}
+
+
+/*=====================================
+        ANIMACIONES
+======================================*/
+
+.banner-servicios,
+
+.servicios-principales,
+
+.proceso,
+
+.porque-servicios,
+
+.faq,
+
+.cta-servicios{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*=====================================
+        RESPONSIVE FINAL
+======================================*/
+
+@media(max-width:992px){
+
+    .footer-contenedor{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .cta-contenido h2{
+
+        font-size:34px;
+
+    }
+
+    .footer-contenedor{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .redes-sociales{
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .whatsapp{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:28px;
+
+    }
+
+}

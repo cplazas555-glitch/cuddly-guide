@@ -1,0 +1,348 @@
+/*=====================================
+        PIE FERROMINER'S
+======================================*/
+
+.pie-ferrominers{
+
+    background:#111;
+
+    color:#fff;
+
+    margin-top:80px;
+
+}
+
+/*=====================================
+        CONTENEDOR
+======================================*/
+
+.contenedor-pie{
+
+    width:95%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:70px 0 50px;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:45px;
+
+}
+
+/*=====================================
+        COLUMNAS
+======================================*/
+
+.columna-pie h2{
+
+    font-size:30px;
+
+    margin:20px 0 15px;
+
+    color:#FFC107;
+
+}
+
+.columna-pie h3{
+
+    color:#FFC107;
+
+    margin-bottom:25px;
+
+    font-size:22px;
+
+}
+
+.columna-pie p{
+
+    color:#d7d7d7;
+
+    line-height:1.9;
+
+    font-size:15px;
+
+}
+
+/*=====================================
+        LOGO
+======================================*/
+
+.logo-pie{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #FFC107;
+
+}
+
+/*=====================================
+        LISTAS
+======================================*/
+
+.columna-pie ul{
+
+    list-style:none;
+
+}
+
+.columna-pie ul li{
+
+    margin-bottom:18px;
+
+    color:#d7d7d7;
+
+    transition:.3s;
+
+}
+
+.columna-pie ul li:hover{
+
+    color:#FFC107;
+
+    padding-left:8px;
+
+}
+
+.columna-pie ul li a{
+
+    color:#d7d7d7;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.columna-pie ul li a:hover{
+
+    color:#FFC107;
+
+}
+/*=====================================
+        REDES SOCIALES
+======================================*/
+
+.redes-sociales{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+.redes-sociales a{
+
+    width:45px;
+
+    height:45px;
+
+    background:#1d1d1d;
+
+    border:2px solid #333;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#FFC107;
+
+    font-size:18px;
+
+    transition:.35s;
+
+}
+
+.redes-sociales a:hover{
+
+    background:#FFC107;
+
+    color:#111;
+
+    transform:translateY(-5px);
+
+}
+
+/*=====================================
+        CONTACTO
+======================================*/
+
+.contacto-pie li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+    line-height:1.7;
+
+}
+
+.contacto-pie li i{
+
+    color:#FFC107;
+
+    margin-top:4px;
+
+    min-width:18px;
+
+}
+
+/*=====================================
+        COPYRIGHT
+======================================*/
+
+.copyright{
+
+    background:#0a0a0a;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.contenedor-copyright{
+
+    width:95%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:22px 0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.contenedor-copyright p{
+
+    color:#bdbdbd;
+
+    font-size:14px;
+
+}
+
+.contenedor-copyright strong{
+
+    color:#FFC107;
+
+}
+
+/*=====================================
+        RESPONSIVE
+======================================*/
+
+@media(max-width:1200px){
+
+    .contenedor-pie{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contenedor-pie{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .logo-pie{
+
+        margin:auto;
+
+    }
+
+    .redes-sociales{
+
+        justify-content:center;
+
+    }
+
+    .contacto-pie li{
+
+        justify-content:center;
+
+        text-align:left;
+
+    }
+
+    .contenedor-copyright{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .contenedor-pie{
+
+        padding:50px 20px 35px;
+
+    }
+
+    .columna-pie h2{
+
+        font-size:26px;
+
+    }
+
+    .columna-pie h3{
+
+        font-size:20px;
+
+    }
+
+    .columna-pie p,
+
+    .columna-pie li{
+
+        font-size:14px;
+
+    }
+
+    .redes-sociales a{
+
+        width:42px;
+
+        height:42px;
+
+        font-size:16px;
+
+    }
+
+}
